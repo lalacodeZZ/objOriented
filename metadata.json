@@ -1,0 +1,6 @@
+{
+  "name": "ObjectLens",
+  "description": "Interactive OOPs concept visualizer for C++, Java, and Spring Boot covering stack/heap memory, vtables, inheritance, slicing, and IoC proxies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
